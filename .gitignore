@@ -10,15 +10,23 @@ yarn-error.log*
 .env.development.local
 .env.test.local
 .env.production.local
+!.env.example
 
 # Test files
 test-*.js
+
+# Backup files
+*.bak
+*.orig
+*.tmp
 
 # IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+.windsurf/
+.history/
 
 # OS generated files
 .DS_Store
